@@ -7,7 +7,7 @@ Architecting multi-tenant SaaS platforms, real-time webhook & hardware integrati
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-irshadkonnola.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://irshadkonnola.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Irshad_Konnola-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irshad-konnola-954516226)
-[![Agency](https://img.shields.io/badge/Co--Founder-Tencio_Agency-4F46E5?style=for-the-badge&logo=astro&logoColor=white)](https://tencio.vercel.app/)
+[![Agency](https://img.shields.io/badge/Founder-Tencio_Agency-4F46E5?style=for-the-badge&logo=astro&logoColor=white)](https://tencio.vercel.app/)
 
 </div>
 
